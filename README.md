@@ -35,10 +35,6 @@ Cash Register
   * total
   * items
   * previous_transactions
-* Methods
-  * add_item(item, price, quantity)
-  * apply_discount()
-  * void_last_transaction()
 
 ### Task 3: Develop, Test, and Refine the Code
 

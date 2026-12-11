@@ -7,6 +7,7 @@ class CashRegister:
     self.total = 0
     self.items = []
     self.previous_transactions = []
+      # Keep effective amounts aligned so voiding remains correct after discounts.
     self._transaction_totals = []
 
   @property
